@@ -1,0 +1,5 @@
+# Private preview copy of the 3D site, rebuilt from its source files (includes a downloaded copy of three.js)
+gridhaven-v3/preview/
+node_modules/
+.env
+.env.*
